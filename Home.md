@@ -12,3 +12,4 @@ It is a superset of JavaScript - takes in JavaScript program and adds new featur
 ![image](https://github.com/florypaul/TypeScript/assets/101526610/dfe85103-daaa-408b-a790-07a330d7617a)
 
 
+Google TypeScript guide - https://google.github.io/styleguide/tsguide.html
