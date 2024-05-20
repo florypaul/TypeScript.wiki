@@ -1,5 +1,7 @@
 TypeScript is an open source language which builds on JavaScript
 
+https://www.typescriptlang.org/  
+
 https://scrimba.com/learn/typescript/what-is-typescript-cavQKQAp 
 
 It is a superset of JavaScript - takes in JavaScript program and adds new features to it
